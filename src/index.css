@@ -1,0 +1,40 @@
+/* --- START OF FILE index.css --- */
+
+/* tailwind css */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-inter: "Roboto", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.lg-container {
+  max-width: 1200px; /* Adjust as needed for your design */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.banner_slide_item {
+    display:flex !important;
+    flex-direction: column; /* Default to column for mobile */
+    justify-content:space-between;
+    align-items: center;
+    gap:2rem; /* Reduced gap for smaller screens */
+    padding: 2rem 0; /* Add some padding */
+}
+
+@media (min-width: 768px) { /* Apply row layout for medium screens and up */
+  .banner_slide_item {
+    flex-direction: row;
+    gap: 7.5rem;
+    padding: 0;}}
